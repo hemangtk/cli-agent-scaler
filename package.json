@@ -1,0 +1,21 @@
+{
+  "name": "cli-agent",
+  "version": "1.0.0",
+  "description": "Conversational CLI agent that reasons in an INPUT -> THINK -> TOOL -> OBSERVE -> OUTPUT loop and can build websites from natural-language instructions.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["ai", "agent", "cli", "openai", "scaler"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "openai": "^4.67.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
